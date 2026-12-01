@@ -7,3 +7,7 @@
 ## Lien vers le dépôt GitHub
 
 [GitHub](https://github.com/Juliette0070/adventOfCode2026)
+
+## Lien vers le README.md de chaque jour
+
+- [Jour 1](Jour_1/README.md)

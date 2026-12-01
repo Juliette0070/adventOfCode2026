@@ -24,5 +24,9 @@ sorted_vals = sorted(vals.items(), key=lambda item: item[1], reverse=True)
 res = sorted_vals[0][0] * sorted_vals[1][0] * sorted_vals[2][0]
 print(sorted_vals[0][0], "*", sorted_vals[1][0], "*", sorted_vals[2][0], "=", res)
 
+# multiplier les 3vals qui apparaissent le moins
+res = sorted_vals[-1][0] * sorted_vals[-2][0] * sorted_vals[-3][0]
+print(sorted_vals[-1][0], "*", sorted_vals[-2][0], "*", sorted_vals[-3][0], "=", res)
+
 # fermeture du fichier
 fichier.close()
