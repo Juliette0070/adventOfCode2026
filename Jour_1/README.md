@@ -1,5 +1,9 @@
 # Jour 1
 
+## Lien vers le README.md du projet
+
+[README](README.md)
+
 ## Partie 1
 
 ### Sujet
