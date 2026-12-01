@@ -2,7 +2,7 @@
 
 ## Lien vers le README.md du projet
 
-[README](README.md)
+[README](../README.md)
 
 ## Partie 1
 
