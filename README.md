@@ -11,3 +11,4 @@
 ## Lien vers le README.md de chaque jour
 
 - [Jour 1](Jour_1/README.md)
+- [Jour 2](Jour_2/README.md)
